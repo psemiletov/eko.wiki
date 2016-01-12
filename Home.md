@@ -1,1 +1,1 @@
-Currently EKO on GitHub is in the alpha-state after the transition the source to the new sound processing engine. It's not properly usable now.
+EKO' source code is mixed Public Domain and GPL v3, so when you contribute some code, put it be under the license of the module's license.
