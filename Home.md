@@ -1,1 +1,1 @@
-EKO' source code is mixed Public Domain and GPL v3, so when you contribute some code, put it be under the license of the module's license.
+EKO' source code is Public Domain.
